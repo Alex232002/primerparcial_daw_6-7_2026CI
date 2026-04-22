@@ -1,0 +1,31 @@
+:root {
+    /* pseudoelemento para crear variables perosnalizar tambien conosido como custom properties */
+    --blanco : #fff;
+    --oscuro : #000;
+    --primario : #007bff;
+    --secundario : #6c757d(255, 193, 7, 1);
+    --gris : #6c757d;
+
+}
+
+html {
+    font-size:62.5%; 
+}
+body {
+    font-size: 16px;
+    font-family: 'Arial', sans-serif; /*fuente segura*/
+}
+/*1 rem = 10px*/
+
+.titulo {
+    text-align: center;
+    font-size: 3.8rem;
+    color: var(--primario);
+    font-family: 'Times New Roman', Times, serif;/*fuente segura*/
+}
+
+
+.titulo span {
+    font-size: 2rem;
+    color:var(--secundario);
+}
